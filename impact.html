@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notre Impact | ECO SHIFT</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+<a href="index.html" class="logo">ECO<span>SHIFT</span> 🌱</a>
+<nav>
+<a href="index.html">Accueil</a>
+<a href="learn.html">Comprendre</a>
+<a href="tips.html">Conseils</a>
+<a href="impact.html" class="active">Notre impact</a>
+</nav>
+</header>
+<div class="eroom-monitor">
+<div class="monitor-header"><span>🌱 ECO SHIFT MONITOR</span><span class="live-status">● LIVE</span></div>
+<div class="monitor-stats">
+<div><small>Poids de cette page</small><strong id="page-weight">Calcul...</strong></div>
+<div><small>Total de la session</small><strong id="session-weight">Calcul...</strong></div>
+<div><small>Pages visitées</small><strong id="pages-visited">0</strong></div>
+<div><small>Réduction</small><strong id="reduction">--</strong></div>
+</div>
+<div id="eroom-status" class="monitor-status">Mesure en cours...</div>
+</div>
+<main>
+<section class="intro">
+<span class="section-tag">LES RÉSULTATS</span>
+<h2>Votre navigation a un impact.</h2>
+<p>Chaque page visitée représente des données chargées. ECO SHIFT vous permet de suivre ces données et de découvrir les progrès réalisés pendant votre parcours.</p>
+</section>
+<section class="features">
+<article class="feature-card"><div class="feature-icon">📄</div><h3>Votre parcours</h3><p>Le compteur indique le nombre de pages consultées.</p></article>
+<article class="feature-card"><div class="feature-icon">📦</div><h3>Données transférées</h3><p>Suivez les octets transférés pendant votre session.</p></article>
+<article class="feature-card"><div class="feature-icon">🌱</div><h3>Éco-conception</h3><p>Comparez le poids des pages pour vérifier leur progression.</p></article>
+</section>
+<section class="cta">
+<h2>Le changement commence par un clic.</h2>
+<p>Recommencez votre parcours et découvrez le web autrement.</p>
+<a href="index.html" class="btn-primary" onclick="sessionStorage.removeItem('ecoShiftData')">Recommencer →</a>
+</section>
+</main>
+<footer><p>© 2026 ECO SHIFT — Le numérique plus léger 🌱</p></footer>
+<script src="js/monitor.js"></script>
+</body>
+</html>
